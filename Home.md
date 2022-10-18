@@ -1,0 +1,1 @@
+Development of New crypto currency. The project was completed using Proof of Stake Algorithm. 
